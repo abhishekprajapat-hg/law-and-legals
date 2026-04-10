@@ -1,0 +1,11 @@
+node_modules
+.next
+dist
+coverage
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+frontend/.next
+backend/node_modules
+frontend/node_modules
